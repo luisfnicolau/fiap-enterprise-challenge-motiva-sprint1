@@ -1,0 +1,12 @@
+FILA DE MANUTENÇÃO DO CMA (ordenada por prioridade)
+
+Código    Tipo    Local                IS   Classe Crit Tend/dia Dias→50 Prior.  Ação
+CALL-0415 CALLBOX SP-348 km 98.1     30.9  CRÍTICA    3    -2.45       0  153.2  Atendimento prioritário (equipe em até 4 h)
+PMV-0031  PMV     SP-348 km 112.5    44.3  CRÍTICA    3    -1.51       0  126.4  Atendimento prioritário (equipe em até 4 h)
+SCA-0007  SCA     SP-348 km 120.3    67.8  ATENÇÃO    3    -0.67      27   69.4  Programar manutenção (até 48 h)
+CFTV-0142 CFTV    SP-330 km 47.2     76.0   NORMAL    3    -0.51      52   53.0  Inspecionar (até 7 dias)
+CFTV-0150 CFTV    SP-330 km 52.9     74.7  ATENÇÃO    2    -0.02       -   37.9  Inspecionar (até 7 dias)
+SAT-0208  SAT     SP-330 km 88.0     96.2   NORMAL    1      0.0       -    3.8  Monitorar
+
+Busca: equipamentos em trecho de serra -> PMV-0031, SCA-0007, CALL-0415
+Busca: equipamentos do tipo CFTV -> CFTV-0142, CFTV-0150
